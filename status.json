@@ -1,6 +1,11 @@
 {
  "activity": [
   {
+   "icon": "\ud83d\udd34",
+   "text": "ETH \u2014 ETHUSDT \u2014 LONG \u00b7 LOSS \u00b7 Entrada: $1,703.34 \u00b7 Stop Loss: $1,669.13 (-2.01%) \u00b7 Notional: $632.15 \u00b7 Leverage aceptable: 10x / 12x / 14x \u00b7 Margen requerido: $63.22 / $52.68 / $45.15 \u00b7 Salida: $1,680.32 \u00b7 Movimiento del activo: -1.35% \u00b7 Motivo salida: Strategy Exit \u00b7 Fees: -$0.63 \u00b7 Funding: 0.00 \u00b7 PnL precio: -$8.54 \u00b7 PnL neto: -$9.17 \u00b7 Equity ETH: $10,000.00 \u2192 $9,990.83",
+   "time": "2026-12-01T18:00:20.139379+00:00"
+  },
+  {
    "icon": "\ud83d\udfe2",
    "text": "ETH \u2014 LONG abierto a $1,703.34",
    "time": "2026-12-01T08:00:12.851462+00:00"
@@ -12,7 +17,7 @@
   },
   {
    "icon": "\ud83d\udd34",
-   "text": "ETH \u2014 ETHUSDT \u2014 LONG \u00b7 WIN \u00b7 Entrada: $1,692.25 \u00b7 Stop Loss: $1,653.46 (-2.29%) \u00b7 Notional: $551.26 \u00b7 Leverage aceptable: 10x / 12x / 14x \u00b7 Margen requerido: $55.13 / $45.94 / $39.38 \u00b7 Salida: $1,696.96 \u00b7 Movimiento del activo: +0.28% \u00b7 Motivo salida: Strategy Exit \u00b7 Fees: -$0.55 \u00b7 Funding: 0.00 \u00b7 PnL precio: +$1.54 \u00b7 PnL neto: +$0.98 \u00b7 Equity ETH: $10,000.00 \u2192 $10,000.98",
+   "text": "ETH \u2014 ETHUSDT \u2014 LONG \u00b7 LOSS \u00b7 Entrada: $1,692.25 \u00b7 Stop Loss: $1,653.46 (-2.29%) \u00b7 Notional: $551.26 \u00b7 Leverage aceptable: 10x / 12x / 14x \u00b7 Margen requerido: $55.13 / $45.94 / $39.38 \u00b7 Salida: $1,680.32 \u00b7 Movimiento del activo: -0.70% \u00b7 Motivo salida: Strategy Exit \u00b7 Fees: -$0.63 \u00b7 PnL neto: -$9.17 \u00b7 Equity ETH: $10,010.15 \u2192 $10,000.98",
    "time": "2026-12-01T06:00:18.053839+00:00"
   },
   {
@@ -62,7 +67,7 @@
   },
   {
    "icon": "\ud83d\udd34",
-   "text": "ETH \u2014 ETHUSDT \u2014 LONG \u00b7 WIN \u00b7 Entrada: $1,671.42 \u00b7 Stop Loss: $1,631.68 (-2.38%) \u00b7 Notional: $517.91 \u00b7 Leverage aceptable: 10x / 12x / 14x \u00b7 Margen requerido: $51.79 / $43.16 / $36.99 \u00b7 Salida: $1,696.96 \u00b7 Movimiento del activo: +1.53% \u00b7 Motivo salida: Strategy Exit \u00b7 Fees: -$0.55 \u00b7 PnL neto: +$0.98 \u00b7 Equity ETH: $9,991.02 \u2192 $9,992.00",
+   "text": "ETH \u2014 ETHUSDT \u2014 LONG \u00b7 LOSS \u00b7 Entrada: $1,671.42 \u00b7 Stop Loss: $1,631.68 (-2.38%) \u00b7 Notional: $517.91 \u00b7 Leverage aceptable: 10x / 12x / 14x \u00b7 Margen requerido: $51.79 / $43.16 / $36.99 \u00b7 Salida: $1,680.32 \u00b7 Movimiento del activo: +0.53% \u00b7 Motivo salida: Strategy Exit \u00b7 Fees: -$0.63 \u00b7 PnL neto: -$9.17 \u00b7 Equity ETH: $10,001.17 \u2192 $9,992.00",
    "time": "2026-11-28T12:00:13.443539+00:00"
   },
   {
@@ -94,22 +99,17 @@
    "icon": "\ud83d\udfe2",
    "text": "BTC \u2014 LONG abierto a $61,590.72",
    "time": "2026-11-27T13:00:11.616028+00:00"
-  },
-  {
-   "icon": "\ud83d\udfe1",
-   "text": "BTC \u2014 Se\u00f1al detectada",
-   "time": "2026-11-27T13:00:11.616028+00:00"
   }
  ],
- "combined_current_capital": 19641.9,
- "combined_pnl_usd": -358.1,
+ "combined_current_capital": 19632.73,
+ "combined_pnl_usd": -367.27,
  "combined_starting_capital": 20000.0,
  "episodes": 59,
  "episodes_target": 120,
- "general_state": "Operaci\u00f3n activa",
- "generated_utc": "2026-12-01T17:10:09.998501+00:00",
- "last_update_utc": "2026-12-01T17:00:11.951840+00:00",
- "result_pct": -1.79,
+ "general_state": "Recolectando datos",
+ "generated_utc": "2026-12-01T18:10:09.765084+00:00",
+ "last_update_utc": "2026-12-01T18:00:20.139379+00:00",
+ "result_pct": -1.84,
  "signals_detected": 62,
  "signals_skipped": 1,
  "status": "RUNNING",
@@ -123,18 +123,12 @@
    "public_state": "\ud83d\udfe0 Entrada pendiente"
   },
   "ETHUSDT": {
-   "current_price": null,
-   "entry_price": 1703.34,
-   "equity_usd": 9677.17,
+   "equity_usd": 9668.0,
    "name": "ETHUSDT",
-   "open_duration": "9h 10m",
-   "open_pnl_pct": null,
-   "open_pnl_usd": null,
-   "opened_at": "08:00 UTC",
-   "pnl_pct": -3.23,
-   "pnl_usd": -322.83,
-   "position": "LONG",
-   "public_state": "\ud83d\udfe2 Trade tomado"
+   "pnl_pct": -3.32,
+   "pnl_usd": -332.0,
+   "position": "NONE",
+   "public_state": "\ud83d\udfe0 Entrada pendiente"
   }
  },
  "trade_curve": [
@@ -1880,13 +1874,44 @@
    "stop_price": 1653.46,
    "symbol": "ETHUSDT",
    "trade": 56
+  },
+  {
+   "accepted_leverages": [
+    10,
+    12,
+    14
+   ],
+   "closed_at": "2026-12-01T17:00:00+00:00",
+   "cumulative_pct": -3.32,
+   "duration": "9h 00m",
+   "entry_at": "2026-12-01T08:00:00+00:00",
+   "entry_price": 1703.34,
+   "exit_price": 1680.32,
+   "exit_reason": "Strategy Exit",
+   "fees": -0.63,
+   "funding": 0,
+   "margins": {
+    "10": 63.22,
+    "12": 52.68,
+    "14": 45.15
+   },
+   "move_pct": -1.35,
+   "notional": 632.15,
+   "outcome": "LOSS",
+   "pnl_price": -8.54,
+   "public_equity_usd": 9668.0,
+   "public_impact_usd": -9.17,
+   "stop_pct": -2.01,
+   "stop_price": 1669.13,
+   "symbol": "ETHUSDT",
+   "trade": 57
   }
  ],
  "trade_stats": {
-  "closed": 56,
-  "loss": 48,
+  "closed": 57,
+  "loss": 49,
   "win": 8,
-  "win_rate": 14.29
+  "win_rate": 14.04
  },
- "trades": 56
+ "trades": 57
 }
