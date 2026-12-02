@@ -107,8 +107,8 @@
  "episodes": 61,
  "episodes_target": 120,
  "general_state": "Recolectando datos",
- "generated_utc": "2026-12-02T18:10:10.453749+00:00",
- "last_update_utc": "2026-12-02T18:00:11.621852+00:00",
+ "generated_utc": "2026-12-02T19:10:09.672602+00:00",
+ "last_update_utc": "2026-12-02T19:00:27.287128+00:00",
  "result_pct": -1.85,
  "signals_detected": 64,
  "signals_skipped": 1,
@@ -120,7 +120,7 @@
    "pnl_pct": -0.4,
    "pnl_usd": -40.23,
    "position": "NONE",
-   "public_state": "\ud83d\udfe0 Entrada pendiente"
+   "public_state": "Esperando se\u00f1al"
   },
   "ETHUSDT": {
    "equity_usd": 9670.14,
@@ -128,7 +128,7 @@
    "pnl_pct": -3.3,
    "pnl_usd": -329.86,
    "position": "NONE",
-   "public_state": "\ud83d\udfe0 Entrada pendiente"
+   "public_state": "Esperando se\u00f1al"
   }
  },
  "trade_curve": [
@@ -1930,7 +1930,7 @@
    "notional": 880.45,
    "outcome": "LOSS",
    "pnl_price": -4.08,
-   "public_equity_usd": 9959.76,
+   "public_equity_usd": 9959.78,
    "public_impact_usd": -4.96,
    "stop_pct": -1.66,
    "stop_price": 58818.73,
