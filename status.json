@@ -2,6 +2,16 @@
  "activity": [
   {
    "icon": "\ud83d\udd34",
+   "text": "ETH \u2014 Trade rechazado \u2014 vol_filter",
+   "time": "2026-12-14T15:00:13.410144+00:00"
+  },
+  {
+   "icon": "\ud83d\udfe1",
+   "text": "ETH \u2014 Se\u00f1al detectada",
+   "time": "2026-12-14T15:00:13.410144+00:00"
+  },
+  {
+   "icon": "\ud83d\udd34",
    "text": "BTC \u2014 Trade rechazado \u2014 vol_filter",
    "time": "2026-12-14T14:00:16.701694+00:00"
   },
@@ -89,28 +99,18 @@
    "icon": "\ud83d\udfe2",
    "text": "ETH \u2014 LONG abierto a $1,692.25",
    "time": "2026-12-01T03:00:36.772002+00:00"
-  },
-  {
-   "icon": "\ud83d\udfe1",
-   "text": "ETH \u2014 Se\u00f1al detectada",
-   "time": "2026-12-01T03:00:36.772002+00:00"
-  },
-  {
-   "icon": "\ud83d\udfe2",
-   "text": "BTC \u2014 LONG abierto a $60,251.95",
-   "time": "2026-12-01T03:00:34.908786+00:00"
   }
  ],
  "combined_current_capital": 19629.91,
  "combined_pnl_usd": -370.09,
  "combined_starting_capital": 20000.0,
- "episodes": 64,
+ "episodes": 65,
  "episodes_target": 120,
  "general_state": "Recolectando datos",
- "generated_utc": "2026-12-14T14:10:09.681918+00:00",
- "last_update_utc": "2026-12-14T14:00:17.910740+00:00",
+ "generated_utc": "2026-12-14T15:10:10.507723+00:00",
+ "last_update_utc": "2026-12-14T15:00:13.410144+00:00",
  "result_pct": -1.85,
- "signals_detected": 67,
+ "signals_detected": 68,
  "signals_skipped": 1,
  "status": "RUNNING",
  "symbols": {
@@ -128,7 +128,7 @@
    "pnl_pct": -3.3,
    "pnl_usd": -329.86,
    "position": "NONE",
-   "public_state": "Esperando se\u00f1al"
+   "public_state": "\ud83d\udfe0 Entrada pendiente"
   }
  },
  "trade_curve": [
