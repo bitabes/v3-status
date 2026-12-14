@@ -107,8 +107,8 @@
  "episodes": 66,
  "episodes_target": 120,
  "general_state": "Recolectando datos",
- "generated_utc": "2026-12-14T17:10:09.696375+00:00",
- "last_update_utc": "2026-12-14T17:00:12.392362+00:00",
+ "generated_utc": "2026-12-14T18:10:10.613689+00:00",
+ "last_update_utc": "2026-12-14T18:00:11.626488+00:00",
  "result_pct": -1.85,
  "signals_detected": 69,
  "signals_skipped": 1,
@@ -128,7 +128,7 @@
    "pnl_pct": -3.3,
    "pnl_usd": -329.86,
    "position": "NONE",
-   "public_state": "\ud83d\udfe0 Entrada pendiente"
+   "public_state": "Esperando se\u00f1al"
   }
  },
  "trade_curve": [
