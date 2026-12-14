@@ -2,6 +2,16 @@
  "activity": [
   {
    "icon": "\ud83d\udd34",
+   "text": "BTC \u2014 Trade rechazado \u2014 vol_filter",
+   "time": "2026-12-14T14:00:16.701694+00:00"
+  },
+  {
+   "icon": "\ud83d\udfe1",
+   "text": "BTC \u2014 Se\u00f1al detectada",
+   "time": "2026-12-14T14:00:16.701694+00:00"
+  },
+  {
+   "icon": "\ud83d\udd34",
    "text": "ETH \u2014 Trade rechazado \u2014 vol_filter",
    "time": "2026-12-11T23:00:13.098758+00:00"
   },
@@ -89,28 +99,18 @@
    "icon": "\ud83d\udfe2",
    "text": "BTC \u2014 LONG abierto a $60,251.95",
    "time": "2026-12-01T03:00:34.908786+00:00"
-  },
-  {
-   "icon": "\ud83d\udfe1",
-   "text": "BTC \u2014 Se\u00f1al detectada",
-   "time": "2026-12-01T03:00:34.908786+00:00"
-  },
-  {
-   "icon": "\ud83d\udd34",
-   "text": "BTC \u2014 BTCUSDT \u2014 LONG \u00b7 LOSS \u00b7 Entrada: $59,300.66 \u00b7 Stop Loss: $58,707.65 (-1.00%) \u00b7 Notional: $1,484.41 \u00b7 Leverage aceptable: 10x / 12x / 14x \u00b7 Margen requerido: $148.44 / $123.70 / $106.03 \u00b7 Salida: $59,532.09 \u00b7 Movimiento del activo: +0.39% \u00b7 Motivo salida: Strategy Exit \u00b7 Fees: -$0.88 \u00b7 PnL neto: -$4.96 \u00b7 Equity BTC: $9,988.34 \u2192 $9,983.39",
-   "time": "2026-11-29T09:00:10.962081+00:00"
   }
  ],
  "combined_current_capital": 19629.91,
  "combined_pnl_usd": -370.09,
  "combined_starting_capital": 20000.0,
- "episodes": 63,
+ "episodes": 64,
  "episodes_target": 120,
  "general_state": "Recolectando datos",
- "generated_utc": "2026-12-14T13:10:14.373610+00:00",
- "last_update_utc": "2026-12-14T13:00:11.672824+00:00",
+ "generated_utc": "2026-12-14T14:10:09.681918+00:00",
+ "last_update_utc": "2026-12-14T14:00:17.910740+00:00",
  "result_pct": -1.85,
- "signals_detected": 66,
+ "signals_detected": 67,
  "signals_skipped": 1,
  "status": "RUNNING",
  "symbols": {
@@ -120,7 +120,7 @@
    "pnl_pct": -0.4,
    "pnl_usd": -40.23,
    "position": "NONE",
-   "public_state": "Esperando se\u00f1al"
+   "public_state": "\ud83d\udfe0 Entrada pendiente"
   },
   "ETHUSDT": {
    "equity_usd": 9670.14,
