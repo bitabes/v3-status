@@ -107,8 +107,8 @@
  "episodes": 69,
  "episodes_target": 120,
  "general_state": "Operaci\u00f3n activa",
- "generated_utc": "2026-12-22T11:10:09.742377+00:00",
- "last_update_utc": "2026-12-22T11:00:12.982677+00:00",
+ "generated_utc": "2026-12-22T12:10:09.663004+00:00",
+ "last_update_utc": "2026-12-22T12:00:12.117583+00:00",
  "result_pct": -1.94,
  "signals_detected": 72,
  "signals_skipped": 1,
@@ -120,14 +120,14 @@
    "pnl_pct": -0.58,
    "pnl_usd": -57.88,
    "position": "NONE",
-   "public_state": "\ud83d\udfe0 Entrada pendiente"
+   "public_state": "Esperando se\u00f1al"
   },
   "ETHUSDT": {
    "current_price": null,
    "entry_price": 1464.47,
    "equity_usd": 9670.14,
    "name": "ETHUSDT",
-   "open_duration": "92h 10m",
+   "open_duration": "93h 10m",
    "open_pnl_pct": null,
    "open_pnl_usd": null,
    "opened_at": "15:00 UTC",
