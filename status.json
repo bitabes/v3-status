@@ -2,6 +2,16 @@
  "activity": [
   {
    "icon": "\ud83d\udfe2",
+   "text": "BTC \u2014 LONG abierto a $49,121.12",
+   "time": "2026-12-31T19:00:11.924606+00:00"
+  },
+  {
+   "icon": "\ud83d\udfe1",
+   "text": "BTC \u2014 Se\u00f1al detectada",
+   "time": "2026-12-31T19:00:11.924606+00:00"
+  },
+  {
+   "icon": "\ud83d\udfe2",
    "text": "ETH \u2014 LONG abierto a $1,540.52",
    "time": "2026-12-30T01:00:12.956640+00:00"
   },
@@ -89,45 +99,41 @@
    "icon": "\ud83d\udd34",
    "text": "ETH \u2014 Trade rechazado \u2014 vol_filter",
    "time": "2026-12-17T15:00:12.340961+00:00"
-  },
-  {
-   "icon": "\ud83d\udfe1",
-   "text": "ETH \u2014 Se\u00f1al detectada",
-   "time": "2026-12-17T15:00:12.340961+00:00"
-  },
-  {
-   "icon": "\ud83d\udd34",
-   "text": "ETH \u2014 Trade rechazado \u2014 vol_filter",
-   "time": "2026-12-14T17:00:12.392362+00:00"
   }
  ],
  "combined_current_capital": 19642.44,
  "combined_pnl_usd": -357.56,
  "combined_starting_capital": 20000.0,
- "episodes": 73,
+ "episodes": 74,
  "episodes_target": 120,
  "general_state": "Operaci\u00f3n activa",
- "generated_utc": "2026-12-31T18:10:15.154344+00:00",
- "last_update_utc": "2026-12-31T18:00:12.953280+00:00",
+ "generated_utc": "2026-12-31T19:10:09.717916+00:00",
+ "last_update_utc": "2026-12-31T19:00:12.950949+00:00",
  "result_pct": -1.79,
- "signals_detected": 76,
+ "signals_detected": 77,
  "signals_skipped": 1,
  "status": "RUNNING",
  "symbols": {
   "BTCUSDT": {
+   "current_price": null,
+   "entry_price": 49121.12,
    "equity_usd": 9954.78,
    "name": "BTCUSDT",
+   "open_duration": "0h 10m",
+   "open_pnl_pct": null,
+   "open_pnl_usd": null,
+   "opened_at": "19:00 UTC",
    "pnl_pct": -0.45,
    "pnl_usd": -45.22,
-   "position": "NONE",
-   "public_state": "Esperando se\u00f1al"
+   "position": "LONG",
+   "public_state": "\ud83d\udfe2 Trade tomado"
   },
   "ETHUSDT": {
    "current_price": null,
    "entry_price": 1540.52,
    "equity_usd": 9687.66,
    "name": "ETHUSDT",
-   "open_duration": "41h 10m",
+   "open_duration": "42h 10m",
    "open_pnl_pct": null,
    "open_pnl_usd": null,
    "opened_at": "01:00 UTC",
